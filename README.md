@@ -1,42 +1,31 @@
 # Titanic Survival Prediction
 
-## Project Files
-- app.py - Streamlit application
-- train.py - Model training script
-- requirements.txt - Required Python libraries
-- titanic.csv - Titanic dataset
-- model.pkl - Trained Random Forest model
-- preprocessor.pkl - Saved preprocessing object
-- README.md - Project information
-
-## How to Run
-
-1. Open Anaconda Prompt or VS Code terminal.
-2. Go to this project folder.
-3. Install requirements:
-
-    pip install -r requirements.txt
-
-4. If you want to retrain the model:
-
-    python train.py
-
-5. Start the Streamlit app:
-
-    streamlit run app.py
+## Files
+- app.py
+- train.py
+- requirements.txt
+- titanic.csv
+- model.pkl
+- preprocessor.pkl
+- README.md
 
 ## Model
-Algorithm: Random Forest Classifier
+Random Forest Classifier
 
-Test accuracy at creation: 81.56%
+## Dataset
+Titanic passenger dataset with 891 rows and 12 columns.
 
-## Prediction Inputs
-- Passenger Class
-- Sex
-- Age
-- Number of siblings/spouses
-- Number of parents/children
-- Fare
-- Embarkation port
+## Test Accuracy
+82.12%
 
-The app predicts whether the passenger is likely to survive.
+## Run locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Streamlit Cloud
+Upload ALL of these files to the SAME GitHub repository:
+`app.py`, `requirements.txt`, `titanic.csv`, `model.pkl`, `preprocessor.pkl`.
+
+The app loads `model.pkl` and `preprocessor.pkl` directly. `train.py` is included if you want to retrain the model, but it does not need to run when the already-trained pickle files are uploaded.
